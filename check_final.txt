@@ -1,0 +1,9 @@
+PASS  1 README — 문제 문장 있음, 빈칸 없음
+PASS  2 데이터 — 553줄
+PASS  3 코드 문법 — .py 4개 문법 정상
+PASS  4 실행 증거 — train_log.txt가 가장 나중
+PASS  5 틀린 사례 — 있음
+PASS  6 비밀키 — 없음
+PASS  7 개인정보 — 열 이름·값 모두 없음
+PASS  8 AI 기록 — 빈칸 없음
+FAIL 0개
